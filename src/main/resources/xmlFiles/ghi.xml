@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NewsItem>
+    <DateAndTime>20260618120000</DateAndTime>
+    <DateId>20260618</DateId>
+    <NewsItemId>NEWS002</NewsItemId>
+    <DateLineDate>20260618</DateLineDate>
+    <Property FormalName="Category" Value="Business" ValueRef="BUS001"/>
+    <HeadLine>Stock Market Reaches New High</HeadLine>
+    <SubHeadLine>Investors remain optimistic.</SubHeadLine>
+    <ByLine>Business Desk</ByLine>
+    <Author>Reporter Team</Author>
+    <info>Market analysis and trends.</info>
+    <EndOfStory Value="false"/>
+    <Colour r="0" g="200" b="100"/>
+    <Body>
+        <P>Stock markets continued their upward trend.</P>
+        <P>Analysts predict further growth.</P>
+    </Body>
+    <NewsComponent Essential="no" EquivalentsList="IMG002">
+        <Caption>Traders at a stock exchange.</Caption>
+        <PhotoCredit>Market Photos</PhotoCredit>
+        <PhotoAgency>AP</PhotoAgency>
+        <Image ID="IMG002"/>
+    </NewsComponent>
+    <PagePDF Href="page2.pdf" CreationTime="2026-06-18T12:00:00">
+        <SizeInBytes>130000</SizeInBytes>
+    </PagePDF>
+    <ArticlePDF Href="article2.pdf" CreationTime="2026-06-18T12:05:00">
+        <SizeInBytes>275000</SizeInBytes>
+    </ArticlePDF>
+</NewsItem>

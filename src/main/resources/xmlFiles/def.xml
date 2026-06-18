@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NewsItem>
+    <DateAndTime>20260617103000</DateAndTime>
+    <DateId>20260617</DateId>
+    <NewsItemId>NEWS001</NewsItemId>
+    <DateLineDate>20260617</DateLineDate>
+    <Property FormalName="Category" Value="Technology" ValueRef="CAT001"/>
+    <Property FormalName="Region" Value="India" ValueRef="REG001"/>
+    <HeadLine>AI Changes Software Development</HeadLine>
+    <SubHeadLine>New tools are helping developers write code faster.</SubHeadLine>
+    <ByLine>By Tech Reporter</ByLine>
+    <Author>Ashritha</Author>
+    <info>This article discusses the impact of AI on software engineering.</info>
+    <EndOfStory Value="true"/>
+    <Colour r="255" g="100" b="50"/>
+    <Body>
+        <P>Artificial Intelligence is transforming software development.</P>
+        <P>Developers are using AI assistants to improve productivity.</P>
+        <P>Companies are adopting AI-powered tools rapidly.</P>
+    </Body>
+    <NewsComponent Essential="yes" EquivalentsList="IMG001">
+        <Caption>Developer working with AI tools.</Caption>
+        <PhotoCredit>John Photographer</PhotoCredit>
+        <PhotoAgency>Reuters</PhotoAgency>
+        <Image ID="IMG001"/>
+    </NewsComponent>
+    <PagePDF Href="page1.pdf" CreationTime="2026-06-17T10:30:00">
+        <SizeInBytes>120000</SizeInBytes>
+    </PagePDF>
+    <ArticlePDF Href="article1.pdf" CreationTime="2026-06-17T10:35:00">
+        <SizeInBytes>250000</SizeInBytes>
+    </ArticlePDF>
+</NewsItem>

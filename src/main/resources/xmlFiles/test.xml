@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NewsItem>
+    <DateAndTime>20260619150000</DateAndTime>
+    <DateId>20260619</DateId>
+    <NewsItemId>NEWS003</NewsItemId>
+    <DateLineDate>20260619</DateLineDate>
+    <Property FormalName="Category" Value="Politics" ValueRef="POL001"/>
+    <Property FormalName="Country" Value="India" ValueRef="IND001"/>
+    <Property FormalName="Language" Value="English" ValueRef="LANG001"/>
+    <HeadLine>Government Announces New Digital Initiative</HeadLine>
+    <SubHeadLine>
+        Program aims to improve access to public services.
+    </SubHeadLine>
+    <ByLine>National News Desk</ByLine>
+    <Author>Rahul Sharma</Author>
+    <info>
+        Government launches a nationwide digital transformation program.
+    </info>
+    <EndOfStory Value="true"/>
+    <Colour r="25" g="120" b="220"/>
+    <Body>
+        <P>The government today announced a new digital initiative.</P>
+        <P>The project focuses on improving citizen access to services.</P>
+        <P>Several departments will participate in the rollout.</P>
+        <P>The implementation is expected to begin next month.</P>
+    </Body>
+    <NewsComponent Essential="yes" EquivalentsList="IMG101">
+        <Caption>Officials announcing the new initiative.</Caption>
+        <PhotoCredit>Staff Photographer</PhotoCredit>
+        <PhotoAgency>Reuters</PhotoAgency>
+        <Image ID="IMG101"/>
+    </NewsComponent>
+    <NewsComponent Essential="no" EquivalentsList="IMG102">
+        <Caption>Citizens using online government services.</Caption>
+        <PhotoCredit>Media Team
+        </PhotoCredit>
+        <PhotoAgency>AP</PhotoAgency>
+        <Image ID="IMG102"/>
+    </NewsComponent>
+    <PagePDF Href="government_page.pdf" CreationTime="2026-06-19T15:00:00">
+        <SizeInBytes>180000</SizeInBytes>
+    </PagePDF>
+    <PagePDF Href="government_page2.pdf" CreationTime="2026-06-19T15:10:00">
+        <SizeInBytes>185000</SizeInBytes>
+    </PagePDF>
+    <ArticlePDF Href="government_article.pdf" CreationTime="2026-06-19T15:15:00">
+        <SizeInBytes>350000</SizeInBytes>
+    </ArticlePDF>
+</NewsItem>
